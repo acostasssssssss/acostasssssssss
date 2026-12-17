@@ -63,4 +63,4 @@ Acortador de enlaces con slug y URL destino editables, generación de códigos Q
 ### 📬 Contacto
 - 📧 **Email:** acostayancescarlosandres6@gmail.com
 - 💼 **LinkedIn:** https://www.linkedin.com/in/carlos-andres-acosta-yances-33659421b
-- 💻 **GitHub:** github.com/acostasssssssss](https://github.com/acostasssssssss
+- 💻 **GitHub:** https://github.com/acostasssssssss
