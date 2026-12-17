@@ -1,68 +1,66 @@
 # Hola, soy Carlos Andrés Acosta Yances 👋
 
-**Ingeniero de Sistemas** | Backend & Fullstack | Automatización y Testing  
-📍 Montería, Colombia
+**Ingeniero de Sistemas | Backend & Fullstack Developer | Automatización & QA**  
+📍 Montería, Colombia · Disponible para trabajo remoto (ES / EN B2)
 
-Construyo productos tipo **SaaS**, APIs y herramientas de automatización.  
-Me gusta el código limpio, la arquitectura simple y resolver problemas reales.
+Diseño y construyo productos **SaaS**, **APIs REST escalables** y herramientas de **automatización de procesos**. Me enfoco en escribir código limpio, aplicar arquitecturas mantenibles y llevar soluciones reales a producción.
 
 ---
 
 ### 🚀 Sobre mí
-
-- 2+ años de experiencia en **desarrollo, testing y automatización de procesos**
-- Enfocado en **Python (FastAPI)**, **React** y **PostgreSQL**
-- Experiencia desplegando en **VPS, Docker, Railway y Render**
-- Me interesa el backend, la calidad de software y productos open source
-
----
-
-### 🛠️ Stack principal
-
-**Backend:** Python · FastAPI · Flask · JWT · REST APIs  
-**Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite  
-**Datos:** PostgreSQL · MySQL · Redis · MongoDB  
-**DevOps / Tools:** Docker · Git · Linux · Postman · CI básico  
+- **2+ años de experiencia** en desarrollo de software, testing funcional y automatización de procesos.
+- Especializado en el ecosistema **Python (FastAPI)**, **React / TypeScript** y **PostgreSQL**.
+- Experiencia desplegando y administrando infraestructura real en **VPS Linux (Ubuntu, Apache, Systemd, SSL)**, **Docker**, **Render**, **Railway** y **Vercel**.
+- Enfocado en calidad de software, pruebas automatizadas (**Pytest**) y flujos **CI/CD**.
 
 ---
 
-### 📌 Proyectos destacados
+### 🛠️ Stack Tecnológico
 
-#### 🖥️ [SysWatch](https://github.com/acostasssssssss/syswatch-backend)
-Plataforma **SaaS de monitoreo de servidores** en tiempo real (CPU, RAM, disco, red).
+| Área | Tecnologías |
+| :--- | :--- |
+| **Backend & Arquitectura** | Python · FastAPI · Flask · SQLAlchemy · Alembic · JWT · WebSockets · REST APIs · Clean Architecture |
+| **Frontend & Mobile** | React · TypeScript · JavaScript · Tailwind CSS · Vite · Flutter |
+| **Bases de Datos** | PostgreSQL · MySQL · Redis · SQLite · MongoDB |
+| **DevOps, Testing & Tools** | Docker · Linux VPS · Git · GitHub Actions (CI/CD) · Pytest · Postman · Render · Railway · Vercel |
 
-- Backend: FastAPI + WebSockets + PostgreSQL + Redis  
-- Frontend: React + Tailwind + Recharts  
-- Agente ligero para VPS Linux  
-- Auth JWT · Alertas · Docker  
+---
 
-➡️ [Backend](https://github.com/acostasssssssss/syswatch-backend) · [Frontend](https://github.com/acostasssssssss/syswatch-frond) · [Agent](https://github.com/acostasssssssss/syswatch-agent)
+### 📌 Proyectos Destacados
 
-#### 🔗 [LinkForge](https://github.com/acostasssssssss/api-acortador)
-Acortador de URLs **open source** con slug y destino editables, analytics e historial de cambios.
+#### 💳 CrediTrack — Plataforma Fintech SaaS *(Producción)*
+Plataforma SaaS multi-tenant para la gestión de cartera y recaudo en terreno.
+- **Arquitectura:** App móvil **Offline-First** (Flutter / Drift), panel web administrador (React / Tailwind CSS) y backend escalable en **FastAPI + PostgreSQL**.
+- **Enfoque:** Seguridad, sincronización confiable de datos y operación en entornos de baja conectividad.
+- 🔗 [Ver Showcase y Arquitectura](https://github.com/acostasssssssss/creditrack-showcase)
 
-- FastAPI async + SQLAlchemy + PostgreSQL  
-- Frontend React + TypeScript + Tailwind  
-- Edit token · QR · expiración · arquitectura desacoplada  
+#### 🤖 GÉNESIS — Asistente de IA Modular
+Asistente virtual de escritorio con arquitectura desacoplada y comunicación en tiempo real.
+- **Backend:** Clean Architecture en Python y FastAPI, memoria selectiva, voz (STT/TTS/Wake Word), integración **MCP multi-cuenta** (Gmail/GitHub) y automatización local.
+- **Frontend:** Interfaz HUD de escritorio en React + TypeScript con WebSockets, gestor visual de memoria y telemetría en vivo de cuotas LLM.
+- 🔗 [Backend](https://github.com/acostasssssssss/genesis-backend) · [Frontend](https://github.com/acostasssssssss/genesis-frontend)
 
-➡️ [API](https://github.com/acostasssssssss/api-acortador) · [Frontend](https://github.com/acostasssssssss/link-forge-frond)
+#### 🖥️ SysWatch — Monitoreo de Servidores en Tiempo Real
+Plataforma SaaS de monitoreo de infraestructura (CPU, RAM, disco y red) pensada para servidores VPS Linux.
+- **Stack:** FastAPI + WebSockets + PostgreSQL + Redis · Dashboard en React + Tailwind + Recharts · Agente ligero en Shell · Auth JWT y Docker.
+- 🔗 [Backend](https://github.com/acostasssssssss/syswatch-backend) · [Frontend](https://github.com/acostasssssssss/syswatch-frontend) · [Agent](https://github.com/acostasssssssss/syswatch-agent)
+
+#### 🔗 LinkForge — Acortador de URLs Open Source
+Acortador de enlaces con slug y URL destino editables, generación de códigos QR, expiración, analytics e historial de cambios.
+- **Stack:** FastAPI async + SQLAlchemy + PostgreSQL · Frontend en React + TypeScript + Tailwind CSS.
+- 🔗 [Backend](https://github.com/acostasssssssss/linkforge-backend) · [Frontend](https://github.com/acostasssssssss/linkforge-frontend)
 
 ---
 
 ### 💼 Experiencia
-
-- **Analista de Pruebas y Automatización** — sector salud  
-  Testing funcional, scripts en Python y soporte a despliegues
-- **Desarrollo de software** — páginas web, testing y mejoras en producción
+- **Analista de Pruebas y Automatización de Procesos** — *Medicina Integral (Sector Salud)*  
+  Pruebas funcionales en sistemas críticos, automatización de procesos con scripts en Python y gestión de entornos de producción.
+- **Desarrollador de Software (Prácticas)** — *Gateway*  
+  Desarrollo y mantenimiento web responsive, testing funcional en producción y corrección de incidencias.
 
 ---
 
 ### 📬 Contacto
-
-- 📧 **acostayancescarlosandres6@gmail.com**
-- 💻 [GitHub](https://github.com/acostasssssssss)
-- 📱 +57 311 728 7428
-
----
-
-⭐ Si te interesa alguno de los proyectos, puedes clonarlos, probarlos o dejar feedback.
+- 📧 **Email:** acostayancescarlosandres6@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/carlos-andres-acosta-yances-33659421b
+- 💻 **GitHub:** github.com/acostasssssssss](https://github.com/acostasssssssss
